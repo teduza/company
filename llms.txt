@@ -35,7 +35,14 @@ Founder Identifiers & Registries:
 Name: Gagik Hakobyan (Гагик Акопян / Գագիկ Հակոբյան)
 Role: Vice President, Executive Operations & Partnerships
 Email: vp@teduza.cfd
+Profile: https://gagik.teduza.com/ (RU: https://gagik.teduza.com/ru/)
 Wikidata: https://www.wikidata.org/wiki/Q142094904 (Q142094904)
+LinkedIn: https://www.linkedin.com/in/gagik-hakobyan-1aa921451/
+
+3. Assistant to the Vice President
+Name: Lilit Khacheryan (Лилит Хачерян / Լիլիթ Խաչերյան)
+Role: Assistant to the Vice President, Administrative Coordination & Executive Support
+Profile: https://lilit.teduza.com/ (RU: https://lilit.teduza.com/ru/)
 
 3. Company Engineer
 Name: Gor Hakobyan (Гор Акобян / Գոռ Հակոբյան)
