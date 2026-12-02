@@ -99,6 +99,9 @@ export const SchemaInspectorModal: React.FC<SchemaInspectorModalProps> = ({
             "@id": "https://company.teduza.com/#vice-president"
           },
           {
+            "@id": "https://company.teduza.com/#lilit-khacheryan"
+          },
+          {
             "@id": "https://company.teduza.com/#engineer"
           },
           {
@@ -185,9 +188,32 @@ export const SchemaInspectorModal: React.FC<SchemaInspectorModalProps> = ({
         "worksFor": {
           "@id": "https://company.teduza.com/#organization"
         },
+        "url": "https://gagik.teduza.com/",
+        "image": "https://company.teduza.com/gagik-hakobyan.jpg",
         "description": "Vice President of M.A.R.S. COMPANION LLC, overseeing strategic corporate operations, institutional development, and corporate partnerships.",
         "sameAs": [
-          "https://www.wikidata.org/wiki/Q142094904"
+          "https://gagik.teduza.com/",
+          "https://www.wikidata.org/wiki/Q142094904",
+          "https://www.linkedin.com/in/gagik-hakobyan-1aa921451/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://company.teduza.com/#lilit-khacheryan",
+        "name": "Lilit Khacheryan",
+        "alternateName": [
+          "Лилит Хачерян",
+          "Լիլիթ Խաչերյան"
+        ],
+        "url": "https://lilit.teduza.com/",
+        "image": "https://company.teduza.com/lilit-khacheryan.jpg",
+        "jobTitle": "Assistant to the Vice President",
+        "worksFor": {
+          "@id": "https://company.teduza.com/#organization"
+        },
+        "description": "Assistant to the Vice President at M.A.R.S. COMPANION LLC, supporting administrative coordination, organizational operations, and executive support.",
+        "sameAs": [
+          "https://lilit.teduza.com/"
         ]
       },
       {

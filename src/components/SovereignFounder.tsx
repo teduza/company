@@ -94,8 +94,20 @@ const OfficerCard: React.FC<OfficerCardProps> = ({ member, officerRoleBadge }) =
           </p>
 
           {/* Corporate Contact & Communications Slot */}
-          {(member.emailSlot || member.wikidataUrl) && (
+          {(member.profileUrl || member.emailSlot || member.wikidataUrl) && (
             <div className="pt-4 border-t border-white/[0.08] flex flex-wrap items-center gap-2.5 sm:gap-3">
+              {member.profileUrl && (
+                <a
+                  href={member.profileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl bg-[#dfcba5] hover:bg-white text-black font-cinzel text-xs font-semibold tracking-wider transition-all shadow-[0_2px_12px_rgba(0,0,0,0.4)] group"
+                >
+                  <UserCheck className="w-3.5 h-3.5 text-black group-hover:scale-110 transition-transform" />
+                  <span>{member.profileLabel || 'View Profile'}</span>
+                  <ExternalLink className="w-3 h-3 opacity-70" />
+                </a>
+              )}
               {member.emailSlot && (
                 <a
                   href={`mailto:${member.emailSlot}`}

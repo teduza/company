@@ -39,6 +39,8 @@ export interface ExecutiveMember {
   contactLabel?: string;
   wikidataId?: string;
   wikidataUrl?: string;
+  profileUrl?: string;
+  profileLabel?: string;
 }
 
 export interface CompanyData {
@@ -612,7 +614,19 @@ export const companyDataByLang: Record<Language, CompanyData> = {
         emailSlot: 'vp@teduza.cfd',
         contactLabel: 'Corporate Contact',
         wikidataId: 'Q142094904',
-        wikidataUrl: 'https://www.wikidata.org/wiki/Q142094904'
+        wikidataUrl: 'https://www.wikidata.org/wiki/Q142094904',
+        profileUrl: 'https://gagik.teduza.com/',
+        profileLabel: 'View Profile'
+      },
+      {
+        name: 'Lilit Khacheryan',
+        role: 'Assistant to the Vice President',
+        kicker: 'Executive Support',
+        badge: 'Executive Assistant',
+        bio: 'Supports administrative coordination, organizational operations, executive scheduling, and internal communications within M.A.R.S. COMPANION LLC.',
+        image: '/lilit-khacheryan.jpg',
+        profileUrl: 'https://lilit.teduza.com/',
+        profileLabel: 'View Profile'
       },
       {
         name: 'Gor Hakobyan',
@@ -880,7 +894,19 @@ export const companyDataByLang: Record<Language, CompanyData> = {
         emailSlot: 'vp@teduza.cfd',
         contactLabel: 'Корпоративная связь',
         wikidataId: 'Q142094904',
-        wikidataUrl: 'https://www.wikidata.org/wiki/Q142094904'
+        wikidataUrl: 'https://www.wikidata.org/wiki/Q142094904',
+        profileUrl: 'https://gagik.teduza.com/ru/',
+        profileLabel: 'Открыть профиль'
+      },
+      {
+        name: 'Лилит Хачерян',
+        role: 'Ассистент вице-президента',
+        kicker: 'Исполнительная поддержка',
+        badge: 'Ассистент вице-президента',
+        bio: 'Обеспечивает административную координацию, организационные процессы, сопровождение текущих задач и внутреннюю коммуникацию в M.A.R.S. COMPANION LLC.',
+        image: '/lilit-khacheryan.jpg',
+        profileUrl: 'https://lilit.teduza.com/ru/',
+        profileLabel: 'Открыть профиль'
       },
       {
         name: 'Гор Акобян',
@@ -1148,7 +1174,19 @@ export const companyDataByLang: Record<Language, CompanyData> = {
         emailSlot: 'vp@teduza.cfd',
         contactLabel: 'Կորպորատիվ կապ',
         wikidataId: 'Q142094904',
-        wikidataUrl: 'https://www.wikidata.org/wiki/Q142094904'
+        wikidataUrl: 'https://www.wikidata.org/wiki/Q142094904',
+        profileUrl: 'https://gagik.teduza.com/',
+        profileLabel: 'Դիտել պրոֆիլը'
+      },
+      {
+        name: 'Լիլիթ Խաչերյան',
+        role: 'Փոխնախագահի օգնական',
+        kicker: 'Գործադիր աջակցություն',
+        badge: 'Փոխնախագահի օգնական',
+        bio: 'Ապահովում է վարչական համակարգումը, կազմակերպչական գործընթացները, գործադիր աջակցությունը և ներքին հաղորդակցությունը M.A.R.S. COMPANION LLC-ում:',
+        image: '/lilit-khacheryan.jpg',
+        profileUrl: 'https://lilit.teduza.com/',
+        profileLabel: 'Դիտել պրոֆիլը'
       },
       {
         name: 'Գոռ Հակոբյան',
